@@ -1,0 +1,129 @@
+$bg: #000;
+$text: #fff;
+$orange: #ff6a00;
+
+.header {
+  background: $bg;
+  color: $text;
+  padding: 14px 0;
+  .header-menu {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    .phone {
+      border: 1px solid $text;
+      border-radius: 30px;
+      padding: 10px 15px;
+      a{
+          color: $text;
+      }
+    }
+  }
+
+  .header-menu ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .header-menu ul li {
+    cursor: pointer;
+    color: $text;
+    font-weight: 700;
+    font-size: 18px;
+  }
+  .header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .logo img {
+    width: 24px;
+  }
+
+  .navBar {
+    .navList {
+      display: flex;
+      gap: 15px;
+      list-style: none;
+
+      a li {
+        color: $text;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 400;
+
+        &:hover {
+          color: $orange;
+        }
+      }
+    }
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    button,
+    .theme-toggle,
+    .search-icon {
+      height: 38px;
+      min-width: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      background: #111;
+      color: $text;
+      border: none;
+      font-size: 12px;
+    }
+
+    .account-switch {
+      display: flex;
+      gap: 8px;
+
+      button {
+        padding: 0 14px;
+        border: 1px solid transparent;
+        background: #111;
+
+        &.active {
+          border: 1px solid $orange;
+          color: $orange;
+        }
+      }
+    }
+
+    .theme-toggle {
+      background: #fff;
+      color: #000;
+      font-size: 16px;
+    }
+
+    .langs {
+      display: flex;
+      gap: 6px;
+
+      button {
+        padding: 0 12px;
+
+        &.active {
+          background: #fff;
+          color: #000;
+        }
+      }
+    }
+
+    .search-icon {
+      font-size: 16px;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+.cardBoxes{
+    background-color: black;
+    padding-left: 150px;
+    h2{
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 30px;
+        color: white;
+    }
+    .cards-grid{
+        display: flex;
+        flex-wrap: wrap;
+        gap:20px;
+    }
+}

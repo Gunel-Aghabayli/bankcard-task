@@ -1,0 +1,39 @@
+$bg: #000;
+$text: #fff;
+$orange: #ff6a00;
+
+.card-item {
+  padding: 20px;
+  background: rgb(43, 43, 43);
+  width: 43%;
+  border-radius: 30px;
+  img {
+    width: 315px;
+    border-radius: 15px;
+  }
+  .content {
+    color: $text;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    button {
+      background: #ff6600;
+      color: #fff;
+      border: none;
+      padding: 5px 25px;
+      font-size: 14px;
+      border-radius: 25px;
+      width: 120px;
+      cursor: pointer;
+      transition: background 0.3s;
+
+      &:hover {
+        background: #cc5200;
+      }
+      a {
+        color: #fff;
+      }
+    }
+  }
+}
